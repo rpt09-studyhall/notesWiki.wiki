@@ -1,4 +1,3 @@
-## PUT NOTES HERE
 
 You can use [markdown](https://guides.github.com/features/mastering-markdown/). You can learn how [Github wikis](https://help.github.com/articles/about-github-wikis/) work. The docs don't write themselves, unfortunately.
 
