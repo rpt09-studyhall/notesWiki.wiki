@@ -1,10 +1,6 @@
 ## PUT NOTES HERE
 
-You can use [markdown](https://guides.github.com/features/mastering-markdown/). You can learn how [Github wikis](https://help.github.com/articles/about-github-wikis/) work.
-
-The docs don't write themselves, unfortunately.
-
-![](https://imgs.xkcd.com/comics/documents_2x.png)
+You can use [markdown](https://guides.github.com/features/mastering-markdown/). You can learn how [Github wikis](https://help.github.com/articles/about-github-wikis/) work. The docs don't write themselves, unfortunately.
 
 * [Adding wiki pages via the online interface](https://help.github.com/articles/adding-wiki-pages-via-the-online-interface)
 * [Adding images to wikis](https://help.github.com/articles/adding-images-to-wikis)
@@ -14,3 +10,7 @@ The docs don't write themselves, unfortunately.
 * [Adding and editing wiki pages locally](https://help.github.com/articles/adding-and-editing-wiki-pages-locally)
 * [Viewing a wiki's history of changes](https://help.github.com/articles/viewing-a-wiki-s-history-of-changes)
 * [Searching wikis](https://help.github.com/articles/searching-wikis)
+
+* * *
+
+![](https://imgs.xkcd.com/comics/documents_2x.png)
