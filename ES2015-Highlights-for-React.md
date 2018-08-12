@@ -1,6 +1,4 @@
 
-# ES2015 Highlights for React
-
 ES2015 (ES6) is common in React projects. Highlights here:
 
 ## Table of Contents
