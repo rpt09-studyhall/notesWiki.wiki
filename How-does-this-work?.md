@@ -10,6 +10,6 @@ You can use [markdown](https://guides.github.com/features/mastering-markdown/). 
 * [Viewing a wiki's history of changes](https://help.github.com/articles/viewing-a-wiki-s-history-of-changes)
 * [Searching wikis](https://help.github.com/articles/searching-wikis)
 
-* * *
-
 ![](https://imgs.xkcd.com/comics/documents_2x.png)
+
+[Github Help on Wikis](https://help.github.com/categories/wiki/)
