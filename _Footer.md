@@ -1,0 +1,1 @@
+![](https://github.com/rpt09-studyhall/notesWiki/blob/master/img/niners.jpg)
